@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+venv/
+env/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ChromaDB
+chromadb/*.sqlite3
+chromadb/*/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
